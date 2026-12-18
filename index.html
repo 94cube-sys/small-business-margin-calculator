@@ -1,0 +1,1091 @@
+<!doctype html>
+<html lang="en" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Small Business Pricing, Margin &amp; Break-Even Calculator (Free)</title>
+<meta name="description" content="Free calculator for small businesses, Etsy/Shopify/Amazon sellers and service studios: compare up to 3 products side by side — gross margin, contribution margin, net profit per unit after fees &amp; ads, break-even units and revenue, units for target profit, and recommended minimum price.">
+<meta name="keywords" content="small business margin calculator, pricing calculator, break-even calculator, gross margin calculator, contribution margin, Etsy fee calculator, Shopify profit calculator, Amazon margin calculator, product pricing calculator, unit economics">
+<meta name="author" content="MarginLens">
+<meta name="robots" content="index, follow">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f3f5fb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#070c17" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://94cube-sys.github.io/small-business-margin-calculator/">
+<meta property="og:url" content="https://94cube-sys.github.io/small-business-margin-calculator/">
+<meta property="og:image" content="https://94cube-sys.github.io/small-business-margin-calculator/preview.png">
+<meta property="og:site_name" content="MarginLens">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Small Business Pricing, Margin &amp; Break-Even Calculator — Free">
+<meta property="og:description" content="What does each sale really make? Compare up to 3 products on gross margin, net profit per unit after fees &amp; ads, break-even units and recommended minimum price — free, instant, private.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://94cube-sys.github.io/small-business-margin-calculator/preview.png">
+<meta name="twitter:title" content="Small Business Pricing, Margin &amp; Break-Even Calculator (Free)">
+<meta name="twitter:description" content="Compare up to 3 products on real margin, net profit per unit, break-even units and minimum price. No signup.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230d9488'/%3E%3Cstop offset='1' stop-color='%234f46e5'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M14 46V22h7l11 15 11-15h7v24h-6.5V32l-11.5 15.5L20.5 32v14z' fill='%23fff'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Small Business Pricing, Margin & Break-Even Calculator",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires JavaScript",
+  "description": "Free calculator that compares up to 3 products or services side by side: gross margin, contribution margin, net profit per unit after marketplace fees and ad spend, break-even units and revenue per month, units needed for a target profit, and recommended minimum price for a target net margin.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "featureList": [
+    "Compare up to 3 products, services or pricing tiers side by side",
+    "Marketplace & payment fee presets for Shopify, Etsy, Amazon and Stripe, or custom rates",
+    "Gross Margin $ and %, Contribution Margin per unit and Net Profit per unit after fees and ads",
+    "Break-Even Units and Revenue per month",
+    "Units needed for a target monthly profit",
+    "Recommended minimum price for a target net margin",
+    "Comparison bars, summary table and shareable link"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"How is gross margin calculated?","acceptedAnswer":{"@type":"Answer","text":"Gross Margin $ = unit selling price − COGS/materials − labor/fulfillment − shipping/packaging. Gross Margin % = Gross Margin $ ÷ unit selling price."}},
+    {"@type":"Question","name":"What is contribution margin per unit?","acceptedAnswer":{"@type":"Answer","text":"Contribution margin per unit is gross margin minus all transaction fees: price × (platform fee % + payment processing %) + fixed fee per order. It is what each sale contributes toward your monthly fixed overhead and ad spend."}},
+    {"@type":"Question","name":"How is net profit per unit calculated?","acceptedAnswer":{"@type":"Answer","text":"Net Profit per unit = contribution margin per unit − ad spend / CAC per order. Net Margin % = net profit per unit ÷ unit selling price."}},
+    {"@type":"Question","name":"How are break-even units and revenue per month calculated?","acceptedAnswer":{"@type":"Answer","text":"Break-Even Units per month = monthly fixed overhead ÷ net profit per unit (after fees and ads), rounded up. Break-Even Revenue = break-even units × unit selling price. If net profit per unit is zero or negative, the product cannot break even at that price."}},
+    {"@type":"Question","name":"How many units do I need to hit a target monthly profit?","acceptedAnswer":{"@type":"Answer","text":"Units for Target Profit = (monthly fixed overhead + target monthly profit) ÷ net profit per unit, rounded up. Revenue for target profit = those units × unit selling price."}},
+    {"@type":"Question","name":"How is the recommended minimum price calculated?","acceptedAnswer":{"@type":"Answer","text":"The recommended minimum price is the price at which net margin equals your target net margin: (COGS + labor + shipping + fixed fee per order + CAC) ÷ (1 − fee % − target net margin %), rounded up to the cent. If fee % + target net margin % is 100% or more, no price can reach that margin."}},
+    {"@type":"Question","name":"Which fee presets are included?","acceptedAnswer":{"@type":"Answer","text":"Shopify Payments (2.9% + $0.30), Etsy (6.5% transaction + 3% payment processing + $0.25 listing), Amazon (15% referral + $0.40), Stripe (2.9% + $0.30) and Custom. Every rate is editable — fees vary by plan, region and category, so confirm your own rates."}},
+    {"@type":"Question","name":"Is my data sent anywhere?","acceptedAnswer":{"@type":"Answer","text":"No. The calculator is a single HTML file with no server, no CDN and no analytics. All calculations run in your browser, and an optional share link encodes your inputs in the URL itself."}},
+    {"@type":"Question","name":"Is there a spreadsheet version for my whole business?","acceptedAnswer":{"@type":"Answer","text":"Yes. The 2027 Small Business Pricing, Margin & Cashflow Workbook is a $15 Excel + Google Sheets workbook with 5 tabs: Dashboard, SKU Pricing & Margins, Break-Even & Overhead, Cashflow & Tax Reserve and Fee & Discount Simulator. Launch code MARGIN2027 takes 25% off ($11.25)."}}
+  ]
+}
+</script>
+<style>
+/* ============ Design tokens ============ */
+:root{
+  --bg:#f3f5fb; --surface:#ffffff; --surface-2:#f8fafe; --surface-3:#eef2f9;
+  --text:#0b1424; --text-2:#37445e; --muted:#67748e;
+  --border:#e1e7f1; --border-strong:#c8d1e2;
+  --accent:#0d9488; --accent-2:#4f46e5; --accent-soft:rgba(13,148,136,.10);
+  --good:#047857; --good-soft:rgba(5,150,105,.10);
+  --warn:#b45309; --warn-soft:rgba(217,119,6,.12);
+  --bad:#b91c1c; --bad-soft:rgba(220,38,38,.10);
+  --a:#0d9488; --a-soft:rgba(13,148,136,.12);
+  --b:#4f46e5; --b-soft:rgba(79,70,229,.12);
+  --c:#c2410c; --c-soft:rgba(194,65,12,.12);
+  --track:#e9edf6;
+  --shadow: 0 1px 2px rgba(15,23,42,.04), 0 18px 42px -22px rgba(15,23,42,.22);
+  --shadow-sm: 0 1px 2px rgba(15,23,42,.05);
+  --grad: linear-gradient(120deg,#0d9488 0%, #0891b2 48%, #4f46e5 100%);
+  --glow-1: rgba(13,148,136,.12); --glow-2: rgba(79,70,229,.10);
+  --radius: 20px;
+}
+@media (prefers-color-scheme: dark){
+  :root[data-theme="auto"]{
+    --bg:#070c17; --surface:#0f172a; --surface-2:#0b1324; --surface-3:#17223a;
+    --text:#eef3fb; --text-2:#b6c2d8; --muted:#8a97b2;
+    --border:#1d2a44; --border-strong:#2c3d60;
+    --accent:#2dd4bf; --accent-2:#818cf8; --accent-soft:rgba(45,212,191,.12);
+    --good:#34d399; --good-soft:rgba(52,211,153,.12);
+    --warn:#fbbf24; --warn-soft:rgba(251,191,36,.12);
+    --bad:#f87171; --bad-soft:rgba(248,113,113,.12);
+    --a:#2dd4bf; --a-soft:rgba(45,212,191,.14);
+    --b:#818cf8; --b-soft:rgba(129,140,248,.15);
+    --c:#fb923c; --c-soft:rgba(251,146,60,.15);
+    --track:#1a2742;
+    --shadow: 0 1px 2px rgba(0,0,0,.35), 0 24px 48px -22px rgba(0,0,0,.75);
+    --shadow-sm: 0 1px 2px rgba(0,0,0,.4);
+    --grad: linear-gradient(120deg,#34d399 0%, #38bdf8 48%, #818cf8 100%);
+    --glow-1: rgba(45,212,191,.10); --glow-2: rgba(129,140,248,.12);
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#070c17; --surface:#0f172a; --surface-2:#0b1324; --surface-3:#17223a;
+  --text:#eef3fb; --text-2:#b6c2d8; --muted:#8a97b2;
+  --border:#1d2a44; --border-strong:#2c3d60;
+  --accent:#2dd4bf; --accent-2:#818cf8; --accent-soft:rgba(45,212,191,.12);
+  --good:#34d399; --good-soft:rgba(52,211,153,.12);
+  --warn:#fbbf24; --warn-soft:rgba(251,191,36,.12);
+  --bad:#f87171; --bad-soft:rgba(248,113,113,.12);
+  --a:#2dd4bf; --a-soft:rgba(45,212,191,.14);
+  --b:#818cf8; --b-soft:rgba(129,140,248,.15);
+  --c:#fb923c; --c-soft:rgba(251,146,60,.15);
+  --track:#1a2742;
+  --shadow: 0 1px 2px rgba(0,0,0,.35), 0 24px 48px -22px rgba(0,0,0,.75);
+  --shadow-sm: 0 1px 2px rgba(0,0,0,.4);
+  --grad: linear-gradient(120deg,#34d399 0%, #38bdf8 48%, #818cf8 100%);
+  --glow-1: rgba(45,212,191,.10); --glow-2: rgba(129,140,248,.12);
+}
+
+/* ============ Base ============ */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth; -webkit-text-size-adjust:100%}
+body{
+  margin:0; min-height:100vh; color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Liberation Sans","Noto Sans","Noto Sans CJK KR","Apple SD Gothic Neo","Malgun Gothic","DejaVu Sans",sans-serif;
+  font-size:15.5px; line-height:1.55;
+  background:
+    radial-gradient(1100px 560px at 88% -8%, var(--glow-1), transparent 62%),
+    radial-gradient(900px 520px at -8% 4%, var(--glow-2), transparent 60%),
+    var(--bg);
+  transition: background-color .2s ease, color .2s ease;
+}
+a{color:var(--accent-2); text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit; color:inherit}
+input,select{font:inherit; color:var(--text)}
+.wrap{width:min(1180px, 100% - 32px); margin-inline:auto}
+.sr-only{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap}
+
+/* ============ Header ============ */
+.site-header{
+  position:sticky; top:0; z-index:30;
+  background:color-mix(in srgb, var(--bg) 86%, transparent);
+  -webkit-backdrop-filter:blur(14px); backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--border);
+}
+.header-in{display:flex; align-items:center; justify-content:space-between; gap:14px; height:62px}
+.brand{display:flex; align-items:center; gap:10px; color:var(--text); font-weight:800; letter-spacing:-.02em}
+.brand:hover{text-decoration:none}
+.brand-mark{width:32px; height:32px; border-radius:9px; background:var(--grad); display:grid; place-items:center; color:#fff; font-size:15px; font-weight:900; box-shadow:var(--shadow-sm)}
+.brand-name{font-size:17px}
+.brand-sub{font-size:12px; font-weight:600; color:var(--muted); margin-left:2px; display:none}
+@media (min-width:560px){ .brand-sub{display:inline} }
+.nav{display:flex; align-items:center; gap:6px}
+.nav a{color:var(--text-2); font-weight:600; font-size:13.5px; padding:8px 10px; border-radius:9px}
+.nav a:hover{background:var(--surface-3); text-decoration:none}
+.nav a.nav-cta{background:var(--text); color:var(--bg); padding:8px 13px}
+.nav a.nav-cta:hover{opacity:.9}
+@media (max-width:720px){ .nav a.hide-sm{display:none} .brand-name{font-size:15.5px} }
+.theme-btn{
+  width:38px; height:38px; border-radius:10px; border:1px solid var(--border);
+  background:var(--surface); cursor:pointer; display:grid; place-items:center; font-size:16px;
+  box-shadow:var(--shadow-sm);
+}
+.theme-btn:hover{border-color:var(--border-strong)}
+
+/* ============ Hero ============ */
+.hero{padding:54px 0 20px; text-align:center; position:relative}
+.eyebrow{
+  display:inline-flex; align-items:center; gap:8px; font-size:11.5px; font-weight:800; letter-spacing:.12em;
+  text-transform:uppercase; color:var(--accent); background:var(--accent-soft);
+  padding:7px 13px; border-radius:999px;
+}
+.hero h1{font-size:clamp(32px, 5.2vw, 56px); line-height:1.06; letter-spacing:-.035em; margin:18px auto 14px; max-width:900px; font-weight:850}
+.grad-text{background:var(--grad); -webkit-background-clip:text; background-clip:text; color:transparent}
+.hero .lede{max-width:700px; margin:0 auto; color:var(--text-2); font-size:clamp(15px, 2vw, 18px)}
+.hero-chips{display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin:22px auto 0}
+.hero-chip{
+  display:inline-flex; align-items:center; gap:7px; font-size:13px; font-weight:600; color:var(--text-2);
+  background:var(--surface); border:1px solid var(--border); border-radius:999px; padding:7px 13px; box-shadow:var(--shadow-sm);
+}
+.hero-chip i{width:8px; height:8px; border-radius:50%; display:inline-block}
+.hero-chip i.a{background:var(--a)} .hero-chip i.b{background:var(--b)} .hero-chip i.c{background:var(--c)}
+
+/* ============ Sections ============ */
+main{padding-bottom:40px}
+section.block{padding:30px 0 6px}
+.sec-head{display:flex; align-items:flex-end; justify-content:space-between; gap:16px; flex-wrap:wrap; margin-bottom:16px}
+.sec-head h2{font-size:clamp(22px, 3vw, 30px); letter-spacing:-.025em; margin:0; font-weight:820}
+.sec-head p{margin:4px 0 0; color:var(--muted); font-size:14px}
+.toolbar{display:flex; align-items:center; gap:10px; flex-wrap:wrap}
+.btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:7px;
+  border:1px solid var(--border); background:var(--surface); color:var(--text-2);
+  padding:9px 14px; border-radius:11px; font-size:13px; font-weight:700; cursor:pointer; box-shadow:var(--shadow-sm);
+  transition:border-color .15s ease, transform .05s ease;
+}
+.btn:hover{border-color:var(--border-strong)}
+.btn:active{transform:translateY(1px)}
+.switch{display:inline-flex; align-items:center; gap:9px; font-size:13.5px; font-weight:700; color:var(--text-2); cursor:pointer; user-select:none}
+.switch input{position:absolute; opacity:0; pointer-events:none}
+.switch .sw-track{
+  width:40px; height:24px; border-radius:999px; background:var(--track); border:1px solid var(--border);
+  position:relative; transition:background .15s ease;
+}
+.switch .sw-track::after{
+  content:""; position:absolute; top:2px; left:2px; width:18px; height:18px; border-radius:50%;
+  background:var(--surface); box-shadow:0 1px 3px rgba(0,0,0,.25); transition:transform .15s ease;
+}
+.switch input:checked + .sw-track{background:var(--accent)}
+.switch input:checked + .sw-track::after{transform:translateX(16px); background:#fff}
+.switch input:focus-visible + .sw-track{outline:2px solid var(--accent-2); outline-offset:2px}
+
+/* ============ Product cards ============ */
+.offers-grid{display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:18px}
+body.two-offers .offers-grid{grid-template-columns:repeat(2, minmax(0, 1fr))}
+body.two-offers .offer-card[data-offer="2"]{display:none}
+@media (max-width:940px){ .offers-grid, body.two-offers .offers-grid{grid-template-columns:1fr} }
+
+.offer-card{
+  background:var(--surface); border:1px solid var(--border); border-radius:var(--radius);
+  box-shadow:var(--shadow); overflow:hidden; position:relative; padding:0 0 8px; min-width:0;
+}
+.offer-card::before{content:""; display:block; height:5px; background:var(--oa)}
+.offer-card[data-offer="0"]{--oa:var(--a); --oa-soft:var(--a-soft)}
+.offer-card[data-offer="1"]{--oa:var(--b); --oa-soft:var(--b-soft)}
+.offer-card[data-offer="2"]{--oa:var(--c); --oa-soft:var(--c-soft)}
+.offer-head{display:flex; align-items:center; gap:10px; padding:16px 18px 8px; flex-wrap:wrap}
+.badge{
+  display:inline-grid; place-items:center; min-width:26px; height:26px; padding:0 7px; border-radius:8px;
+  font-size:12.5px; font-weight:900; letter-spacing:.02em; color:#fff; background:var(--oa, var(--accent));
+}
+.badge.a{background:var(--a)} .badge.b{background:var(--b)} .badge.c{background:var(--c)}
+.offer-name{
+  flex:1 1 120px; min-width:0; border:none; background:transparent; font-size:17px; font-weight:800; letter-spacing:-.02em;
+  padding:4px 6px; border-radius:8px; border-bottom:1px dashed transparent; outline:none; width:100%;
+}
+.offer-name:hover{border-bottom-color:var(--border-strong)}
+.offer-name:focus{background:var(--surface-2); border-bottom-color:var(--accent)}
+.win-chips{display:flex; flex-wrap:wrap; gap:5px; width:100%; min-height:0}
+.win-chip{
+  font-size:10.5px; font-weight:800; letter-spacing:.02em; color:var(--good); background:var(--good-soft);
+  border-radius:999px; padding:3px 8px; white-space:nowrap;
+}
+.card-sec{
+  padding:12px 18px 2px; margin-top:6px; font-size:10.5px; font-weight:800; letter-spacing:.12em; text-transform:uppercase;
+  color:var(--muted); border-top:1px solid var(--border);
+}
+.card-sec:first-of-type{border-top:none; margin-top:0}
+.field{display:block; padding:7px 18px 4px}
+.field-top{display:flex; justify-content:space-between; align-items:baseline; gap:8px; margin-bottom:5px}
+.field-label{font-size:13px; font-weight:700; color:var(--text-2)}
+.field-unit{font-size:11px; color:var(--muted); white-space:nowrap}
+.input-wrap{display:flex; align-items:center; border:1px solid var(--border); background:var(--surface-2); border-radius:11px; transition:border-color .12s ease, box-shadow .12s ease; min-width:0}
+.input-wrap:focus-within{border-color:var(--oa, var(--accent)); box-shadow:0 0 0 3px var(--oa-soft, var(--accent-soft))}
+.input-wrap input{
+  flex:1; min-width:0; width:100%; border:none; background:transparent; outline:none; padding:10px 10px; font-size:15.5px;
+  font-weight:700; font-variant-numeric:tabular-nums; letter-spacing:-.01em;
+}
+.input-wrap.select-wrap{padding:0}
+.input-wrap select{
+  flex:1; min-width:0; width:100%; border:none; background:transparent; outline:none; padding:10px 10px;
+  font-size:13.5px; font-weight:700; cursor:pointer; appearance:none; -webkit-appearance:none;
+  background-image:linear-gradient(45deg, transparent 50%, var(--muted) 50%), linear-gradient(135deg, var(--muted) 50%, transparent 50%);
+  background-position:calc(100% - 16px) 50%, calc(100% - 11px) 50%;
+  background-size:5px 5px, 5px 5px; background-repeat:no-repeat; padding-right:28px;
+}
+.input-wrap.has-pre input{padding-left:2px}
+.input-wrap.has-suf input{padding-right:2px}
+.adorn{font-size:12px; font-weight:700; color:var(--muted); white-space:nowrap}
+.adorn.pre{padding-left:11px}
+.adorn.suf{padding-right:11px}
+.mini-grid{display:grid; grid-template-columns:1fr 1fr; gap:0}
+@media (max-width:420px){ .mini-grid{grid-template-columns:1fr} }
+.mini-grid .field{padding:7px 18px 4px}
+.mini-grid .field:first-child{padding-right:9px}
+.mini-grid .field:last-child{padding-left:9px}
+@media (max-width:420px){ .mini-grid .field:first-child, .mini-grid .field:last-child{padding-left:18px; padding-right:18px} }
+
+/* ============ Results ============ */
+#results{padding-top:34px}
+.winner-grid{display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:14px; margin-bottom:16px}
+@media (max-width:860px){ .winner-grid{grid-template-columns:1fr} }
+.winner-card{
+  background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:16px 17px; box-shadow:var(--shadow-sm);
+  position:relative; overflow:hidden; min-width:0;
+}
+.winner-card::after{content:""; position:absolute; inset:auto -30px -40px auto; width:120px; height:120px; border-radius:50%; background:var(--accent-soft); filter:blur(8px); pointer-events:none}
+.wc-top{display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:10px}
+.wc-metric{font-size:11px; font-weight:800; letter-spacing:.1em; text-transform:uppercase; color:var(--muted)}
+.wc-crown{font-size:15px}
+.wc-offer{display:flex; align-items:center; gap:8px; font-size:13.5px; font-weight:700; color:var(--text-2); flex-wrap:wrap}
+.wc-name{overflow-wrap:anywhere}
+.wc-value{font-size:clamp(26px, 3.2vw, 34px); font-weight:850; letter-spacing:-.03em; margin-top:6px; font-variant-numeric:tabular-nums}
+.wc-sub{font-size:12.5px; color:var(--muted); margin-top:3px}
+
+.metric-panels{display:grid; gap:14px; margin-bottom:18px}
+.metric-panel{background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:16px 18px; box-shadow:var(--shadow-sm)}
+.mp-head{display:flex; align-items:baseline; justify-content:space-between; gap:10px; flex-wrap:wrap; margin-bottom:10px}
+.mp-head h3{margin:0; font-size:15.5px; letter-spacing:-.01em}
+.mp-sub{font-size:11.5px; color:var(--muted)}
+.mp-rows{display:grid; gap:8px}
+.mp-row{display:grid; grid-template-columns:minmax(150px, 220px) 1fr minmax(104px, auto); grid-template-areas:"label track val"; align-items:center; gap:12px}
+@media (max-width:620px){
+  .mp-row{grid-template-columns:1fr auto; grid-template-areas:"label val" "track track"; gap:5px 10px}
+}
+.mp-label{grid-area:label; display:flex; align-items:center; gap:7px; min-width:0}
+.mp-name{font-size:13px; font-weight:700; color:var(--text-2); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.mp-win{font-size:10px; font-weight:900; letter-spacing:.04em; text-transform:uppercase; color:var(--good); background:var(--good-soft); padding:2px 6px; border-radius:6px; white-space:nowrap}
+.mp-track{grid-area:track; height:12px; background:var(--track); border-radius:999px; overflow:hidden}
+.mp-fill{height:100%; border-radius:999px; width:0; transition:width .25s ease}
+.mp-fill.a{background:linear-gradient(90deg, var(--a), color-mix(in srgb, var(--a) 72%, #fff))}
+.mp-fill.b{background:linear-gradient(90deg, var(--b), color-mix(in srgb, var(--b) 72%, #fff))}
+.mp-fill.c{background:linear-gradient(90deg, var(--c), color-mix(in srgb, var(--c) 72%, #fff))}
+.mp-val{grid-area:val; text-align:right; font-size:14px; font-weight:800; font-variant-numeric:tabular-nums; letter-spacing:-.01em; white-space:nowrap}
+.mp-val.neg{color:var(--bad)}
+
+/* table */
+.table-card{background:var(--surface); border:1px solid var(--border); border-radius:16px; box-shadow:var(--shadow-sm); overflow:hidden}
+.cmp-table{width:100%; border-collapse:collapse; table-layout:fixed}
+.cmp-table th, .cmp-table td{padding:10px 12px; border-bottom:1px solid var(--border); text-align:right; vertical-align:middle; overflow-wrap:anywhere}
+.cmp-table thead th{background:var(--surface-2); vertical-align:bottom}
+.cmp-table tr:last-child td{border-bottom:none}
+.cmp-table .rowlabel{text-align:left; font-size:13px; font-weight:600; color:var(--text-2); width:36%}
+.cmp-table thead .rowlabel{font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted)}
+.cmp-table th.col{width:21.33%}
+.th-inner{display:flex; flex-direction:column; align-items:flex-end; gap:3px}
+.th-top{display:inline-flex; align-items:center; gap:6px; font-size:13px; font-weight:800; color:var(--text)}
+.th-name{font-size:11px; font-weight:600; color:var(--muted); max-width:100%; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.cmp-table td.val-cell{font-size:13.5px; font-weight:700; font-variant-numeric:tabular-nums; color:var(--text)}
+.cmp-table td.val-cell .cell-flag{display:inline-block; margin-left:4px; font-size:9.5px; font-weight:900; text-transform:uppercase; letter-spacing:.04em; color:var(--good); background:var(--good-soft); border-radius:5px; padding:1px 5px; vertical-align:1px}
+.cmp-table td.val-cell.neg{color:var(--bad)}
+.cmp-table td.val-cell.never{color:var(--warn); font-weight:800}
+.cmp-table tr.key-row td.val-cell.a{background:var(--a-soft)}
+.cmp-table tr.key-row td.val-cell.b{background:var(--b-soft)}
+.cmp-table tr.key-row td.val-cell.c{background:var(--c-soft)}
+.cmp-table tr.key-row td.rowlabel{background:var(--surface-2)}
+.cmp-table tr.key-row .rowlabel{font-weight:800; color:var(--text)}
+.cmp-table tr.key-row td.val-cell{font-size:15px; font-weight:850}
+.cmp-table tr.sub-row td{color:var(--text-2); font-weight:600; font-size:12.5px}
+.cmp-table tr.sub-row .rowlabel{font-weight:600; color:var(--muted); font-size:12.5px}
+.cmp-table tr.sec-row td{background:var(--surface-2); color:var(--muted); font-size:10.5px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; text-align:left; padding:8px 12px}
+@media (max-width:640px){
+  .cmp-table th, .cmp-table td{padding:8px 5px}
+  .cmp-table .rowlabel{width:31%; font-size:11.5px; padding-left:9px; line-height:1.25}
+  .cmp-table th.col{width:23%}
+  .cmp-table td.val-cell{font-size:11.5px; line-height:1.25}
+  .cmp-table tr.key-row td.val-cell{font-size:12.5px}
+  .cmp-table tr.sub-row td, .cmp-table tr.sub-row .rowlabel{font-size:11px}
+  .cmp-table tr.sec-row td{font-size:9.5px; padding:7px 9px}
+  .th-top{font-size:11.5px; gap:4px; flex-wrap:wrap; justify-content:flex-end}
+  .th-name{font-size:10px}
+  .cmp-table td.val-cell .cell-flag{display:block; margin:2px 0 0; padding:0 3px; font-size:8.5px; width:max-content; margin-left:auto}
+}
+.note{
+  font-size:12.5px; color:var(--muted); margin:12px 2px 0; line-height:1.55;
+}
+.note strong{color:var(--text-2)}
+
+/* ============ Pro upsell ============ */
+#pro{padding-top:38px}
+.pro-card{
+  position:relative; overflow:hidden; border-radius:26px; color:#eef3fb;
+  background:
+    radial-gradient(720px 340px at 92% -10%, rgba(45,212,191,.34), transparent 60%),
+    radial-gradient(620px 320px at 0% 110%, rgba(129,140,248,.32), transparent 55%),
+    #0b1730;
+  border:1px solid #1e3355;
+  box-shadow:0 30px 60px -30px rgba(5, 15, 35, .65);
+  padding:34px clamp(20px, 4vw, 44px);
+  display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap:28px; align-items:center;
+}
+@media (max-width:900px){ .pro-card{grid-template-columns:1fr; gap:20px} }
+.pro-kicker{display:inline-flex; align-items:center; gap:8px; font-size:11px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; color:#5eead4; background:rgba(45,212,191,.14); border:1px solid rgba(45,212,191,.3); border-radius:999px; padding:6px 12px}
+.pro-card h2{font-size:clamp(24px, 3.4vw, 38px); letter-spacing:-.03em; line-height:1.1; margin:14px 0 10px; font-weight:850; color:#fff}
+.pro-card p{margin:0; color:#b9c7e2; font-size:14.5px; max-width:600px}
+.pro-tabs{list-style:none; margin:18px 0 0; padding:0; display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:8px}
+@media (max-width:520px){ .pro-tabs{grid-template-columns:1fr} }
+.pro-tabs li{display:flex; gap:8px; align-items:flex-start; font-size:12.5px; color:#cdd8ec; background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.09); border-radius:11px; padding:8px 10px}
+.pro-tabs b{color:#fff; font-weight:800}
+.pro-tabs span.num{font-size:10.5px; font-weight:900; color:#0b1730; background:#5eead4; border-radius:6px; padding:1px 5px; flex:none}
+.pro-cta{
+  display:inline-flex; align-items:center; gap:9px; margin-top:20px; background:#fff; color:#0b1730; font-weight:850; font-size:15px;
+  padding:14px 20px; border-radius:13px; box-shadow:0 14px 30px -14px rgba(0,0,0,.6); transition:transform .06s ease, box-shadow .15s ease;
+}
+.pro-cta:hover{text-decoration:none; transform:translateY(-1px); box-shadow:0 18px 36px -14px rgba(0,0,0,.7)}
+.pro-cta small{font-weight:700; color:#5b6782; font-size:12px}
+.pro-fine{margin-top:12px !important; font-size:12.5px !important; color:#93a4c4 !important}
+.pro-fine code{background:rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.15); padding:2px 6px; border-radius:6px; color:#fff; font-weight:700}
+.pro-side{position:relative; display:grid; gap:10px}
+.pro-stat{display:flex; justify-content:space-between; align-items:center; gap:12px; background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.1); border-radius:13px; padding:12px 14px}
+.pro-stat span{font-size:11px; font-weight:800; letter-spacing:.08em; text-transform:uppercase; color:#8fa1c2}
+.pro-stat b{font-size:20px; font-weight:850; letter-spacing:-.02em; color:#fff; font-variant-numeric:tabular-nums}
+.pro-stat em{font-style:normal; font-size:11.5px; color:#6ee7d4; font-weight:700}
+
+/* ============ FAQ / Footer ============ */
+.faq{display:grid; gap:10px; margin-top:10px}
+.faq details{background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:0 16px; box-shadow:var(--shadow-sm)}
+.faq summary{cursor:pointer; list-style:none; padding:14px 0; font-size:14.5px; font-weight:750; display:flex; justify-content:space-between; align-items:center; gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+"; font-size:19px; font-weight:600; color:var(--muted); line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq .faq-a{padding:0 0 14px; color:var(--text-2); font-size:13.5px; max-width:85ch}
+.site-footer{border-top:1px solid var(--border); padding:26px 0 46px; color:var(--muted); font-size:12.5px}
+.site-footer .foot-in{display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px}
+.site-footer a{color:var(--text-2)}
+.toast{
+  position:fixed; left:50%; bottom:24px; transform:translate(-50%, 16px); opacity:0; pointer-events:none;
+  background:var(--text); color:var(--bg); padding:10px 16px; border-radius:999px; font-size:13px; font-weight:700;
+  box-shadow:var(--shadow); transition:opacity .18s ease, transform .18s ease; z-index:60;
+}
+.toast.show{opacity:1; transform:translate(-50%, 0)}
+
+@media print{
+  .site-header, .toolbar, .theme-btn, #pro, .faq, .site-footer, .toast{display:none !important}
+  body{background:#fff}
+  .offer-card, .winner-card, .metric-panel, .table-card{box-shadow:none}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="#top" aria-label="MarginLens — Small Business Pricing, Margin & Break-Even Calculator">
+      <span class="brand-mark" aria-hidden="true">ML</span>
+      <span class="brand-name">MarginLens</span>
+      <span class="brand-sub">Small Business Margin Calculator</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a class="hide-sm" href="#compare">Products</a>
+      <a class="hide-sm" href="#results">Results</a>
+      <a class="hide-sm" href="#faq">FAQ</a>
+      <a class="nav-cta" href="#pro">Pro Workbook — $15</a>
+      <button class="theme-btn" id="themeBtn" type="button" aria-label="Toggle dark or light mode" title="Toggle theme">◐</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+
+    <section class="hero">
+      <span class="eyebrow">Free · No signup · 100% in your browser</span>
+      <h1>Price it right — <span class="grad-text">know your real margin.</span></h1>
+      <p class="lede">Compare up to three products, services or pricing tiers side by side: what each sale really earns after materials, labor, shipping, marketplace fees and ads — plus the break-even units and minimum price to hit your goal.</p>
+      <div class="hero-chips" aria-hidden="true">
+        <span class="hero-chip"><i class="a"></i>Product A</span>
+        <span class="hero-chip"><i class="b"></i>Product B</span>
+        <span class="hero-chip"><i class="c"></i>Product C</span>
+        <span class="hero-chip">Gross Margin</span>
+        <span class="hero-chip">Net Profit / Unit</span>
+        <span class="hero-chip">Break-Even</span>
+        <span class="hero-chip">Min Price</span>
+      </div>
+    </section>
+
+    <section class="block" id="compare" aria-labelledby="compareTitle">
+      <div class="sec-head">
+        <div>
+          <h2 id="compareTitle">Your products</h2>
+          <p>Enter unit economics for each product. Everything recalculates instantly.</p>
+        </div>
+        <div class="toolbar">
+          <label class="switch" title="Compare two or three products">
+            <input type="checkbox" id="threeToggle" checked>
+            <span class="sw-track" aria-hidden="true"></span>
+            <span>Compare 3 products</span>
+          </label>
+          <button class="btn" id="resetBtn" type="button">↺ Reset</button>
+          <button class="btn" id="shareBtn" type="button">🔗 Copy share link</button>
+        </div>
+      </div>
+      <div class="offers-grid" id="offersGrid"></div>
+    </section>
+
+    <section class="block" id="results" aria-labelledby="resultsTitle">
+      <div class="sec-head">
+        <div>
+          <h2 id="resultsTitle">Side-by-side results</h2>
+          <p id="resultsCount">Comparing 3 products.</p>
+        </div>
+      </div>
+
+      <div class="winner-grid" id="winnerGrid" aria-live="polite"></div>
+      <div class="metric-panels" id="metricPanels"></div>
+
+      <div class="table-card">
+        <table class="cmp-table" id="cmpTable" aria-label="Full product margin comparison table">
+          <thead id="cmpHead"></thead>
+          <tbody id="cmpBody"></tbody>
+        </table>
+      </div>
+      <p class="note"><strong>How the maths works.</strong> Gross Margin $ = price − COGS − labor/fulfillment − shipping/packaging; Gross Margin % = Gross Margin $ ÷ price. Fees = price × (platform fee % + payment processing %) + fixed fee per order. <strong>Contribution Margin</strong> = Gross Margin $ − fees. <strong>Net Profit / unit</strong> = Contribution Margin − ad spend/CAC. <strong>Break-Even Units</strong> = monthly fixed overhead ÷ net profit per unit (rounded up); Break-Even Revenue = units × price. <strong>Units for Target Profit</strong> = (overhead + target monthly profit) ÷ net profit per unit. <strong>Recommended Min Price</strong> = (COGS + labor + shipping + fixed fee + CAC) ÷ (1 − fee % − target net margin %), rounded up to the cent. Estimates only, not financial or tax advice.</p>
+    </section>
+
+    <section id="pro" aria-labelledby="proTitle">
+      <div class="pro-card">
+        <div>
+          <span class="pro-kicker">Pro workbook · $15 · Excel + Google Sheets</span>
+          <h2 id="proTitle">2027 Small Business Pricing, Margin &amp; Cashflow Workbook</h2>
+          <p>Run the whole business on the same maths: price every SKU, cover your overhead, plan 12 months of cashflow and tax reserve, and test discounts before they eat your margin.</p>
+          <ul class="pro-tabs">
+            <li><span class="num">1</span><span><b>Dashboard</b> — avg gross margin, avg net margin, break-even revenue, projected profit + charts</span></li>
+            <li><span class="num">2</span><span><b>SKU Pricing &amp; Margins</b> — 60 rows, fee presets, net profit/unit, break-even &amp; min price per product</span></li>
+            <li><span class="num">3</span><span><b>Break-Even &amp; Overhead</b> — fixed-cost breakdown, break-even units/revenue, target profit planner</span></li>
+            <li><span class="num">4</span><span><b>Cashflow &amp; Tax Reserve</b> — 12-month revenue, COGS, opex, net cashflow + automatic quarterly tax reserve</span></li>
+            <li><span class="num">5</span><span><b>Fee &amp; Discount Simulator</b> — what a discount does to margin and the extra volume needed to break even</span></li>
+            <li><span class="num">✓</span><span><b>Ready to use</b> — sample products, dropdowns, conditional formatting, charts</span></li>
+          </ul>
+          <a class="pro-cta" id="proBuyBtn" href="https://cube941.gumroad.com/l/2027-small-business-pricing-workbook" target="_blank" rel="noopener">
+            Get the Workbook <small>— $15 · instant download</small>
+          </a>
+          <p class="pro-fine">Launch offer: use code <code>MARGIN2027</code> for 25% off ($11.25). 30-day money-back guarantee.</p>
+        </div>
+        <div class="pro-side" aria-hidden="true">
+          <div class="pro-stat"><span>SKU rows</span><b>60 <em>formula-driven</em></b></div>
+          <div class="pro-stat"><span>Workbook tabs</span><b>5 <em>+ hidden lists</em></b></div>
+          <div class="pro-stat"><span>Same maths as this tool</span><b>100% <em>exact</em></b></div>
+          <div class="pro-stat"><span>Works in</span><b>Excel + Sheets</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="faq" aria-labelledby="faqTitle">
+      <div class="sec-head">
+        <div>
+          <h2 id="faqTitle">Pricing &amp; margin FAQ</h2>
+          <p>What the numbers include and what they leave out.</p>
+        </div>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>How is gross margin calculated?</summary>
+          <div class="faq-a">Gross Margin $ = unit selling price − COGS/materials − labor/fulfillment − shipping/packaging. Gross Margin % = Gross Margin $ ÷ unit selling price. It is what is left from each sale to pay transaction fees, ads and overhead.</div>
+        </details>
+        <details>
+          <summary>What is contribution margin per unit?</summary>
+          <div class="faq-a">Contribution margin per unit is gross margin minus all transaction fees: price × (platform fee % + payment processing %) + fixed fee per order. It is the amount each sale contributes toward your monthly fixed overhead and ad spend.</div>
+        </details>
+        <details>
+          <summary>How is net profit per unit calculated?</summary>
+          <div class="faq-a">Net Profit per unit = contribution margin per unit − ad spend/CAC per order. Net Margin % = net profit per unit ÷ unit selling price. This is the number that actually pays rent, software and salaries.</div>
+        </details>
+        <details>
+          <summary>How are break-even units and revenue per month calculated?</summary>
+          <div class="faq-a">Break-Even Units per month = monthly fixed overhead ÷ net profit per unit (after fees and ads), rounded up to a whole unit. Break-Even Revenue = break-even units × unit selling price. If net profit per unit is zero or negative, the product can never break even at that price and the tool shows “Never”.</div>
+        </details>
+        <details>
+          <summary>How many units do I need to hit a target monthly profit?</summary>
+          <div class="faq-a">Units for Target Profit = (monthly fixed overhead + target monthly profit) ÷ net profit per unit, rounded up. Revenue for target profit = those units × unit selling price.</div>
+        </details>
+        <details>
+          <summary>How is the recommended minimum price calculated?</summary>
+          <div class="faq-a">The recommended minimum price is the price at which net margin equals your target net margin: (COGS + labor + shipping + fixed fee per order + CAC) ÷ (1 − fee % − target net margin %), rounded up to the cent. If fee % + target net margin % is 100% or more, no price can reach that margin.</div>
+        </details>
+        <details>
+          <summary>Which fee presets are included?</summary>
+          <div class="faq-a">Shopify Payments (2.9% + $0.30), Etsy (6.5% transaction + 3% payment processing + $0.25 listing), Amazon (15% referral + $0.40), Stripe (2.9% + $0.30) and Custom. Every rate is editable — fees vary by plan, region and category, so confirm your own rates before pricing.</div>
+        </details>
+        <details>
+          <summary>Does the calculator include taxes?</summary>
+          <div class="faq-a">No. It works on a pre-tax basis so products stay comparable. Income tax and sales tax differ by country, state and entity — set money aside separately. The Pro workbook includes a 12-month cashflow tab with an automatic quarterly tax reserve.</div>
+        </details>
+        <details>
+          <summary>Is my data sent anywhere?</summary>
+          <div class="faq-a">No. The calculator is a single HTML file with no server, no CDN and no analytics. All calculations run in your browser, and an optional share link encodes your inputs in the URL itself.</div>
+        </details>
+        <details>
+          <summary>Is there a spreadsheet version for my whole business?</summary>
+          <div class="faq-a">Yes. The <a href="#pro">2027 Small Business Pricing, Margin &amp; Cashflow Workbook</a> is a $15 Excel + Google Sheets workbook with 5 tabs: Dashboard, SKU Pricing &amp; Margins, Break-Even &amp; Overhead, Cashflow &amp; Tax Reserve and Fee &amp; Discount Simulator. Launch code <code>MARGIN2027</code> takes 25% off ($11.25).</div>
+        </details>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot-in">
+    <div>© 2027 MarginLens · Free small business pricing, margin &amp; break-even calculator. Estimates only — not financial, tax or legal advice.</div>
+    <div>Private by design: no signup, no cookies, no tracking. <a href="#pro">Pro workbook — $15</a></div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+
+  var LETTERS = ['a','b','c'];
+  var NAMES = ['Product A','Product B','Product C'];
+
+  var PRESETS = {
+    custom:  {label:'Custom rates',                       platform:0,    proc:0,   fixed:0},
+    shopify: {label:'Shopify Payments (2.9% + $0.30)',    platform:0,    proc:2.9, fixed:0.30},
+    etsy:    {label:'Etsy (6.5% + 3% + $0.25)',           platform:6.5,  proc:3,   fixed:0.25},
+    amazon:  {label:'Amazon (15% + $0.40)',               platform:15,   proc:0,   fixed:0.40},
+    stripe:  {label:'Stripe (2.9% + $0.30)',              platform:0,    proc:2.9, fixed:0.30}
+  };
+
+  var DEFAULTS = [
+    {name:'Etsy Candle — 8 oz',     price:32, cogs:7.50,  labor:4.00, ship:5.50, preset:'etsy',    platform:6.5, proc:3.0, fixed:0.25, cac:6.00,  overhead:800,  targetProfit:1500, targetMargin:20},
+    {name:'Shopify Skincare Set',   price:58, cogs:18.00, labor:6.00, ship:7.50, preset:'shopify', platform:0.0, proc:2.9, fixed:0.30, cac:12.00, overhead:1500, targetProfit:2500, targetMargin:25},
+    {name:'Amazon Desk Gadget',     price:45, cogs:14.00, labor:2.50, ship:4.50, preset:'amazon',  platform:15.0,proc:0.0, fixed:0.40, cac:8.00,  overhead:1200, targetProfit:2000, targetMargin:15}
+  ];
+
+  var FIELDS = [
+    {sec:'Pricing & product cost', key:'price',  label:'Unit selling price',        unit:'per unit',        prefix:'$', mid:true},
+    {sec:'Pricing & product cost', key:'cogs',   label:'COGS / materials',          unit:'per unit',        prefix:'$', mid:true},
+    {sec:'Pricing & product cost', key:'labor',  label:'Labor / fulfillment',       unit:'per unit',        prefix:'$', mid:true},
+    {sec:'Pricing & product cost', key:'ship',   label:'Shipping & packaging',      unit:'per unit',        prefix:'$', mid:true},
+    {sec:'Marketplace & payment fees', key:'preset', label:'Fee preset',            unit:'pick one',        select:true},
+    {sec:'Marketplace & payment fees', key:'platform', label:'Platform fee',        unit:'% of price',      suffix:'%', mid:true},
+    {sec:'Marketplace & payment fees', key:'proc',     label:'Payment processing',  unit:'% of price',      suffix:'%', mid:true},
+    {sec:'Marketplace & payment fees', key:'fixed',    label:'Fixed fee',           unit:'per order',       prefix:'$'},
+    {sec:'Ads & monthly goals', key:'cac',          label:'Ad spend / CAC',           unit:'per order',       prefix:'$'},
+    {sec:'Ads & monthly goals', key:'overhead',     label:'Monthly fixed overhead',   unit:'allocated to this product', prefix:'$', mid:true},
+    {sec:'Ads & monthly goals', key:'targetProfit', label:'Target monthly profit',    unit:'after overhead',  prefix:'$', mid:true},
+    {sec:'Ads & monthly goals', key:'targetMargin', label:'Target net margin',        unit:'for min price',   suffix:'%'}
+  ];
+
+  var state = { products: DEFAULTS.map(function(d){ return Object.assign({}, d); }), three: true };
+  var toastTimer = null;
+
+  function $(sel, root){ return (root || document).querySelector(sel); }
+  function $all(sel, root){ return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
+
+  function esc(s){
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function toNum(v){
+    if (typeof v === 'number') return isFinite(v) ? v : 0;
+    var n = parseFloat(String(v == null ? '' : v).replace(/[,$%\s]/g, ''));
+    return isFinite(n) ? n : 0;
+  }
+  function clamp0(n){ return n < 0 ? 0 : n; }
+
+  function fmtMoney2(n){
+    if (n == null || !isFinite(n)) return '—';
+    var neg = n < 0;
+    return (neg ? '−' : '') + '$' + Math.abs(n).toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2});
+  }
+  function fmtMoney0(n){
+    if (n == null || !isFinite(n)) return '—';
+    var neg = n < 0;
+    return (neg ? '−' : '') + '$' + Math.round(Math.abs(n)).toLocaleString('en-US');
+  }
+  function fmtPct1(n){
+    if (n == null || !isFinite(n)) return '—';
+    return n.toFixed(1) + '%';
+  }
+  function fmtUnits(n){
+    if (n == null || !isFinite(n)) return 'Never';
+    return Math.round(n).toLocaleString('en-US') + ' units';
+  }
+  function fmtUnitsNum(n){
+    if (n == null || !isFinite(n)) return 'Never';
+    return Math.round(n).toLocaleString('en-US');
+  }
+
+  function computeProduct(o){
+    var price = clamp0(toNum(o.price));
+    var cogs = clamp0(toNum(o.cogs));
+    var labor = clamp0(toNum(o.labor));
+    var ship = clamp0(toNum(o.ship));
+    var platform = clamp0(toNum(o.platform));
+    var proc = clamp0(toNum(o.proc));
+    var fixed = clamp0(toNum(o.fixed));
+    var cac = clamp0(toNum(o.cac));
+    var overhead = clamp0(toNum(o.overhead));
+    var targetProfit = clamp0(toNum(o.targetProfit));
+    var targetMargin = Math.min(99.9, clamp0(toNum(o.targetMargin)));
+
+    var grossProfit = price - cogs - labor - ship;
+    var grossMarginPct = price > 0 ? grossProfit / price * 100 : 0;
+    var feePctTotal = platform + proc;
+    var feeTotal = price * feePctTotal / 100 + fixed;
+    var feePct = price > 0 ? feeTotal / price * 100 : 0;
+    var contribution = grossProfit - feeTotal;
+    var netUnit = contribution - cac;
+    var netMarginPct = price > 0 ? netUnit / price * 100 : 0;
+
+    var breakEvenUnits = null, breakEvenRevenue = null;
+    if (netUnit > 0){
+      breakEvenUnits = Math.ceil(overhead / netUnit - 1e-9);
+      breakEvenRevenue = breakEvenUnits * price;
+    }
+    var targetUnits = null, targetRevenue = null;
+    if (netUnit > 0){
+      targetUnits = Math.ceil((overhead + targetProfit) / netUnit - 1e-9);
+      targetRevenue = targetUnits * price;
+    }
+    var minPrice = null;
+    var denom = 1 - feePctTotal / 100 - targetMargin / 100;
+    if (denom > 0){
+      minPrice = Math.ceil((cogs + labor + ship + fixed + cac) / denom * 100 - 1e-9) / 100;
+    }
+
+    return {
+      price:price, cogs:cogs, labor:labor, ship:ship, platform:platform, proc:proc, fixed:fixed,
+      cac:cac, overhead:overhead, targetProfit:targetProfit, targetMargin:targetMargin,
+      grossProfit:grossProfit, grossMarginPct:grossMarginPct, feePctTotal:feePctTotal, feeTotal:feeTotal,
+      feePct:feePct, contribution:contribution, netUnit:netUnit, netMarginPct:netMarginPct,
+      breakEvenUnits:breakEvenUnits, breakEvenRevenue:breakEvenRevenue,
+      targetUnits:targetUnits, targetRevenue:targetRevenue, minPrice:minPrice
+    };
+  }
+
+  var METRICS = [
+    {key:'netUnit',        better:'high', cardLabel:'Best Net Profit / Unit',  panelTitle:'Net Profit per Unit',
+     panelSub:'After fees and ad spend — what each sale adds to overhead', fmt:fmtMoney2, tieTol:0.005,
+     cardSub:function(r){ return 'Net margin ' + fmtPct1(r.netMarginPct) + ' · ' + fmtMoney0(r.price) + ' price'; }},
+    {key:'grossMarginPct', better:'high', cardLabel:'Best Gross Margin %',     panelTitle:'Gross Margin %',
+     panelSub:'Price − COGS − labor − shipping, as a share of price', fmt:fmtPct1, tieTol:0.05,
+     cardSub:function(r){ return fmtMoney2(r.grossProfit) + ' gross profit per unit'; }},
+    {key:'breakEvenUnits', better:'low',  cardLabel:'Lowest Break-Even Units', panelTitle:'Break-Even Units / Month',
+     panelSub:'Shorter bar is better · monthly fixed overhead ÷ net profit per unit (after ads)', fmt:fmtUnits, tieTol:0,
+     cardSub:function(r){ return fmtMoney0(r.breakEvenRevenue) + ' revenue/mo to break even'; }}
+  ];
+
+  function activeIdx(){
+    return state.three ? [0,1,2] : [0,1];
+  }
+  function productDisplayName(i){
+    var nm = String(state.products[i].name || '').trim();
+    return nm ? NAMES[i] + ' · ' + nm : NAMES[i];
+  }
+
+  function buildProducts(){
+    var grid = $('#offersGrid');
+    var html = '';
+    for (var i = 0; i < 3; i++){
+      var d = state.products[i];
+      html += '<article class="offer-card" data-offer="' + i + '">';
+      html += '<div class="offer-head">';
+      html += '<span class="badge ' + LETTERS[i] + '" aria-hidden="true">' + LETTERS[i].toUpperCase() + '</span>';
+      html += '<input class="offer-name" data-key="name" data-offer="' + i + '" type="text" value="' + esc(d.name) + '" placeholder="Product or service name" aria-label="' + NAMES[i] + ' name" autocomplete="off" maxlength="48">';
+      html += '<div class="win-chips" id="winChips' + i + '"></div>';
+      html += '</div>';
+
+      var j = 0;
+      while (j < FIELDS.length){
+        var f = FIELDS[j];
+        html += '<div class="card-sec">' + esc(f.sec) + '</div>';
+        // grouped rows: collect consecutive mid fields into a mini-grid (2 per row)
+        var group = [];
+        while (j < FIELDS.length && FIELDS[j].sec === f.sec){
+          if (FIELDS[j].mid){
+            group.push(FIELDS[j]);
+            j++;
+            if (group.length === 2){ html += renderMiniGroup(group, i, d); group = []; }
+          } else {
+            if (group.length){ html += renderMiniGroup(group, i, d); group = []; }
+            html += renderField(FIELDS[j], i, d);
+            j++;
+          }
+        }
+        if (group.length) html += renderMiniGroup(group, i, d);
+      }
+      html += '</article>';
+    }
+    grid.innerHTML = html;
+  }
+
+  function renderField(f, i, d){
+    if (f.select){
+      var opts = '';
+      Object.keys(PRESETS).forEach(function(k){
+        opts += '<option value="' + k + '"' + (d.preset === k ? ' selected' : '') + '>' + esc(PRESETS[k].label) + '</option>';
+      });
+      return '<label class="field"><span class="field-top"><span class="field-label">' + esc(f.label) + '</span><span class="field-unit">' + esc(f.unit) + '</span></span>' +
+        '<span class="input-wrap select-wrap"><select data-key="preset" data-offer="' + i + '" aria-label="' + NAMES[i] + ' — fee preset">' + opts + '</select></span></label>';
+    }
+    var cls = 'input-wrap' + (f.prefix ? ' has-pre' : '') + (f.suffix ? ' has-suf' : '');
+    var h = '<label class="field"><span class="field-top"><span class="field-label">' + esc(f.label) + '</span><span class="field-unit">' + esc(f.unit) + '</span></span>';
+    h += '<span class="' + cls + '">';
+    if (f.prefix) h += '<span class="adorn pre" aria-hidden="true">' + f.prefix + '</span>';
+    h += '<input data-key="' + f.key + '" data-offer="' + i + '" type="text" inputmode="decimal" value="' + esc(d[f.key]) + '" aria-label="' + NAMES[i] + ' — ' + esc(f.label) + '" autocomplete="off">';
+    if (f.suffix) h += '<span class="adorn suf" aria-hidden="true">' + f.suffix + '</span>';
+    h += '</span></label>';
+    return h;
+  }
+
+  function renderMiniGroup(fields, i, d){
+    var h = '<div class="mini-grid">';
+    for (var k = 0; k < fields.length; k++) h += renderField(fields[k], i, d);
+    h += '</div>';
+    return h;
+  }
+
+  function computeAll(){
+    return state.products.map(computeProduct);
+  }
+
+  function findWinner(results, metric){
+    var idxs = activeIdx();
+    if (metric.better === 'low'){
+      var valid = idxs.filter(function(i){ return results[i][metric.key] != null; });
+      if (!valid.length) return {winners: [], best: null};
+      var min = Math.min.apply(null, valid.map(function(i){ return results[i][metric.key]; }));
+      var winners = valid.filter(function(i){ return Math.abs(results[i][metric.key] - min) <= metric.tieTol; });
+      return {winners: winners, best: min};
+    }
+    var vals = idxs.map(function(i){ return results[i][metric.key]; });
+    var max = Math.max.apply(null, vals);
+    if (!(max > 0) && metric.key !== 'netUnit' && metric.key !== 'grossMarginPct') return {winners: [], best: null};
+    if (metric.key === 'grossMarginPct' && !(max !== 0)) return {winners: [], best: null};
+    var wins = [];
+    if (metric.key === 'netUnit'){
+      wins = idxs.filter(function(i){ return results[i].netUnit > 0 && Math.abs(results[i].netUnit - max) <= metric.tieTol; });
+    } else {
+      wins = idxs.filter(function(i){ return Math.abs(results[i][metric.key] - max) <= metric.tieTol; });
+    }
+    return {winners: wins, best: max};
+  }
+
+  function renderWinners(results){
+    var html = '';
+    for (var m = 0; m < METRICS.length; m++){
+      var metric = METRICS[m];
+      var w = findWinner(results, metric);
+      html += '<div class="winner-card">';
+      html += '<div class="wc-top"><span class="wc-metric">' + metric.cardLabel + '</span><span class="wc-crown" aria-hidden="true">👑</span></div>';
+      if (!w.winners.length){
+        html += '<div class="wc-offer"><span class="wc-name">No product qualifies yet</span></div>';
+        html += '<div class="wc-value">—</div>';
+        html += '<div class="wc-sub">' + (metric.key === 'breakEvenUnits' ? 'Net profit per unit is zero or negative — raise price or cut costs.' : 'Enter costs and a price to see the winner.') + '</div>';
+      } else {
+        var i0 = w.winners[0];
+        var r0 = results[i0];
+        html += '<div class="wc-offer"><span class="badge ' + LETTERS[i0] + '" aria-hidden="true">' + LETTERS[i0].toUpperCase() + '</span><span class="wc-name">' + esc(productDisplayName(i0)) + (w.winners.length > 1 ? ' (tie)' : '') + '</span></div>';
+        html += '<div class="wc-value">' + metric.fmt(r0[metric.key]) + '</div>';
+        html += '<div class="wc-sub">' + metric.cardSub(r0) + '</div>';
+      }
+      html += '</div>';
+    }
+    $('#winnerGrid').innerHTML = html;
+  }
+
+  function renderPanels(results){
+    var idxs = activeIdx();
+    var html = '';
+    for (var m = 0; m < METRICS.length; m++){
+      var metric = METRICS[m];
+      var w = findWinner(results, metric);
+      var vals = idxs.map(function(i){ return results[i][metric.key]; });
+      var maxAbs = 0;
+      vals.forEach(function(v){ if (v != null && Math.abs(v) > maxAbs) maxAbs = Math.abs(v); });
+      html += '<div class="metric-panel" data-metric="' + metric.key + '">';
+      html += '<div class="mp-head"><h3>' + metric.panelTitle + '</h3><span class="mp-sub">' + metric.panelSub + '</span></div>';
+      html += '<div class="mp-rows">';
+      for (var k = 0; k < idxs.length; k++){
+        var i = idxs[k];
+        var r = results[i];
+        var v = r[metric.key];
+        var pct = (v != null && maxAbs > 0) ? Math.max(0, Math.abs(v) / maxAbs * 100) : 0;
+        if (v != null && v < 0) pct = 0;
+        var isWin = w.winners.indexOf(i) !== -1;
+        html += '<div class="mp-row">';
+        html += '<div class="mp-label"><span class="badge ' + LETTERS[i] + '" aria-hidden="true" style="min-width:20px;height:20px;font-size:10.5px;border-radius:6px">' + LETTERS[i].toUpperCase() + '</span><span class="mp-name">' + esc(productDisplayName(i)) + '</span>' + (isWin ? '<span class="mp-win">Best</span>' : '') + '</div>';
+        html += '<div class="mp-track"><div class="mp-fill ' + LETTERS[i] + '" style="width:' + pct.toFixed(1) + '%"></div></div>';
+        html += '<div class="mp-val' + (v != null && v < 0 ? ' neg' : '') + '">' + metric.fmt(v) + '</div>';
+        html += '</div>';
+      }
+      html += '</div></div>';
+    }
+    $('#metricPanels').innerHTML = html;
+  }
+
+  var TABLE = [
+    {sec:'Pricing & product cost'},
+    {label:'Unit selling price',            f:fmtMoney2, v:function(r){ return r.price; }},
+    {label:'COGS / materials',              f:fmtMoney2, v:function(r){ return r.cogs; }},
+    {label:'Labor / fulfillment',           f:fmtMoney2, v:function(r){ return r.labor; }},
+    {label:'Shipping & packaging',          f:fmtMoney2, v:function(r){ return r.ship; }},
+    {sec:'Margins & fees'},
+    {label:'Gross Margin ($)',              f:fmtMoney2, v:function(r){ return r.grossProfit; }},
+    {label:'Gross Margin (%)',              f:fmtPct1,   v:function(r){ return r.grossMarginPct; }, key:true, metric:'grossMarginPct'},
+    {label:'Fees per order ($)',            f:fmtMoney2, v:function(r){ return r.feeTotal; }, sub:true},
+    {label:'Fees (% of price)',             f:fmtPct1,   v:function(r){ return r.feePct; }, sub:true},
+    {label:'Contribution Margin / unit',    f:fmtMoney2, v:function(r){ return r.contribution; }},
+    {label:'Ad spend / CAC per order',      f:fmtMoney2, v:function(r){ return r.cac; }, sub:true},
+    {label:'Net Profit / unit',             f:fmtMoney2, v:function(r){ return r.netUnit; }, key:true, metric:'netUnit', allowNeg:true},
+    {label:'Net Margin (%)',                f:fmtPct1,   v:function(r){ return r.netMarginPct; }, allowNeg:true},
+    {sec:'Break-even & targets'},
+    {label:'Break-Even Units / month',      f:fmtUnits,  v:function(r){ return r.breakEvenUnits; }, key:true, metric:'breakEvenUnits', never:true},
+    {label:'Break-Even Revenue / month',    f:fmtMoney0, v:function(r){ return r.breakEvenRevenue; }, never:true},
+    {label:'Units for Target Profit',       f:fmtUnits,  v:function(r){ return r.targetUnits; }, key:true, never:true},
+    {label:'Revenue for Target Profit',     f:fmtMoney0, v:function(r){ return r.targetRevenue; }, never:true},
+    {label:'Recommended Min Price',         f:fmtMoney2, v:function(r){ return r.minPrice; }},
+    {label:'Target net margin',             f:fmtPct1,   v:function(r){ return r.targetMargin; }, sub:true},
+    {label:'Monthly fixed overhead',        f:fmtMoney0, v:function(r){ return r.overhead; }, sub:true},
+    {label:'Target monthly profit',         f:fmtMoney0, v:function(r){ return r.targetProfit; }, sub:true}
+  ];
+
+  function renderTable(results){
+    var idxs = activeIdx();
+    var head = '<tr><th class="rowlabel" scope="col">Metric</th>';
+    for (var k = 0; k < idxs.length; k++){
+      var i = idxs[k];
+      head += '<th class="col" scope="col"><span class="th-inner"><span class="th-top"><span class="badge ' + LETTERS[i] + '" aria-hidden="true" style="min-width:20px;height:20px;font-size:10.5px;border-radius:6px">' + LETTERS[i].toUpperCase() + '</span>' + esc(productDisplayName(i)) + '</span></span></th>';
+    }
+    head += '</tr>';
+    $('#cmpHead').innerHTML = head;
+
+    var winnersByMetric = {};
+    METRICS.forEach(function(m){ winnersByMetric[m.key] = findWinner(results, m).winners; });
+
+    var body = '';
+    TABLE.forEach(function(row){
+      if (row.sec){
+        body += '<tr class="sec-row"><td colspan="' + (idxs.length + 1) + '">' + esc(row.sec) + '</td></tr>';
+        return;
+      }
+      var cls = row.key ? 'key-row' : (row.sub ? 'sub-row' : '');
+      body += '<tr class="' + cls + '">';
+      body += '<td class="rowlabel">' + esc(row.label) + '</td>';
+      for (var k = 0; k < idxs.length; k++){
+        var i = idxs[k];
+        var r = results[i];
+        var v = row.v(r);
+        var cellCls = 'val-cell ' + LETTERS[i];
+        if (row.allowNeg && typeof v === 'number' && v < 0) cellCls += ' neg';
+        if (row.never && v == null) cellCls += ' never';
+        var isWin = row.metric && winnersByMetric[row.metric] && winnersByMetric[row.metric].indexOf(i) !== -1;
+        var txt = row.f(v);
+        body += '<td class="' + cellCls + '">' + esc(txt) + (isWin ? '<span class="cell-flag">Best</span>' : '') + '</td>';
+      }
+      body += '</tr>';
+    });
+    $('#cmpBody').innerHTML = body;
+  }
+
+  function renderChips(results){
+    for (var i = 0; i < 3; i++){
+      var el = $('#winChips' + i);
+      if (!el) continue;
+      var chips = [];
+      if (activeIdx().indexOf(i) !== -1){
+        METRICS.forEach(function(metric){
+          var w = findWinner(results, metric);
+          if (w.winners.indexOf(i) !== -1){
+            chips.push(metric.key === 'netUnit' ? 'Best net profit / unit' : (metric.key === 'grossMarginPct' ? 'Best gross margin %' : 'Lowest break-even'));
+          }
+        });
+      }
+      el.innerHTML = chips.map(function(c){ return '<span class="win-chip">' + esc(c) + '</span>'; }).join('');
+    }
+  }
+
+  function render(){
+    var results = computeAll();
+    var idxs = activeIdx();
+    $('#resultsCount').textContent = 'Comparing ' + idxs.length + ' products.';
+    renderWinners(results);
+    renderPanels(results);
+    renderTable(results);
+    renderChips(results);
+    document.body.classList.toggle('two-offers', !state.three);
+  }
+
+  // ---- inputs ----
+  var grid = $('#offersGrid');
+
+  grid.addEventListener('input', function(e){
+    var t = e.target;
+    var i = Number(t.getAttribute('data-offer'));
+    var key = t.getAttribute('data-key');
+    if (isNaN(i) || !key) return;
+    if (key === 'name'){
+      state.products[i].name = t.value;
+    } else if (key === 'preset'){
+      return;
+    } else {
+      state.products[i][key] = t.value;
+      if (key === 'platform' || key === 'proc' || key === 'fixed'){
+        state.products[i].preset = 'custom';
+        var sel = grid.querySelector('select[data-offer="' + i + '"][data-key="preset"]');
+        if (sel) sel.value = 'custom';
+      }
+    }
+    render();
+  });
+
+  grid.addEventListener('change', function(e){
+    var t = e.target;
+    var i = Number(t.getAttribute('data-offer'));
+    var key = t.getAttribute('data-key');
+    if (key !== 'preset' || isNaN(i)) return;
+    var p = PRESETS[t.value] || PRESETS.custom;
+    var prod = state.products[i];
+    prod.preset = t.value;
+    if (t.value !== 'custom'){
+      prod.platform = p.platform;
+      prod.proc = p.proc;
+      prod.fixed = p.fixed;
+      ['platform','proc','fixed'].forEach(function(k){
+        var inp = grid.querySelector('input[data-offer="' + i + '"][data-key="' + k + '"]');
+        if (inp) inp.value = prod[k];
+      });
+    }
+    render();
+  });
+
+  $('#threeToggle').addEventListener('change', function(){
+    state.three = this.checked;
+    render();
+  });
+
+  $('#resetBtn').addEventListener('click', function(){
+    state.products = DEFAULTS.map(function(d){ return Object.assign({}, d); });
+    state.three = true;
+    $('#threeToggle').checked = true;
+    buildProducts();
+    if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+    render();
+    showToast('Reset to the example products');
+  });
+
+  function encodeState(){
+    var payload = { p: state.products, t: state.three ? 1 : 0 };
+    return btoa(unescape(encodeURIComponent(JSON.stringify(payload)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+  }
+  function decodeState(s){
+    try {
+      var b64 = s.replace(/-/g, '+').replace(/_/g, '/');
+      while (b64.length % 4) b64 += '=';
+      var payload = JSON.parse(decodeURIComponent(escape(atob(b64))));
+      if (!payload || !Array.isArray(payload.p) || payload.p.length !== 3) return false;
+      state.products = payload.p.map(function(x, i){ return Object.assign({}, DEFAULTS[i], x); });
+      state.three = payload.t !== 0;
+      return true;
+    } catch (err){ return false; }
+  }
+
+  $('#shareBtn').addEventListener('click', function(){
+    var url = location.origin + location.pathname + location.search + '#s=' + encodeState();
+    var done = function(){ showToast('Share link copied to clipboard'); };
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, function(){ window.prompt('Copy this link:', url); });
+    } else {
+      window.prompt('Copy this link:', url);
+    }
+    try { history.replaceState(null, '', '#s=' + encodeState()); } catch (err){}
+  });
+
+  function showToast(msg){
+    var t = $('#toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ t.classList.remove('show'); }, 2200);
+  }
+
+  // ---- theme ----
+  var themeBtn = $('#themeBtn');
+  function resolvedTheme(){
+    var t = document.documentElement.getAttribute('data-theme');
+    if (t === 'light' || t === 'dark') return t;
+    return (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+  }
+  function applyStoredTheme(){
+    var saved = null;
+    try { saved = localStorage.getItem('marginlens-theme'); } catch (err){}
+    document.documentElement.setAttribute('data-theme', saved === 'light' || saved === 'dark' ? saved : 'auto');
+    themeBtn.textContent = resolvedTheme() === 'dark' ? '☀' : '◐';
+  }
+  themeBtn.addEventListener('click', function(){
+    var next = resolvedTheme() === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    try { localStorage.setItem('marginlens-theme', next); } catch (err){}
+    themeBtn.textContent = next === 'dark' ? '☀' : '◐';
+  });
+
+  // ---- init ----
+  var hash = location.hash || '';
+  if (hash.indexOf('#s=') === 0){
+    if (decodeState(hash.slice(3))) $('#threeToggle').checked = state.three;
+  }
+  applyStoredTheme();
+  buildProducts();
+  render();
+})();
+</script>
+</body>
+</html>
