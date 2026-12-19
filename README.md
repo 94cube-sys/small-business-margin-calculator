@@ -42,7 +42,7 @@ Outputs:
 
 Running the whole business? The **2027 Small Business Pricing, Margin & Cashflow Workbook** ($15, Excel + Google Sheets) has 5 formula-driven tabs: Dashboard, SKU Pricing & Margins (60 rows, same exact maths as this tool), Break-Even & Overhead, Cashflow & Tax Reserve and Fee & Discount Simulator.
 
-→ **https://cube941.gumroad.com/l/2027-small-business-pricing-workbook** — launch code `MARGIN2027` for 25% off ($11.25).
+→ **https://cube941.gumroad.com/l/2027-small-business-pricing-workbook/MARGIN2027** — discount link (code `MARGIN2027` applied automatically, 25% off → $11.25).
 
 ## Files
 
